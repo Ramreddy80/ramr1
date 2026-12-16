@@ -6,7 +6,7 @@ public class CalculatorTest {
 
     Calculator c = new Calculator();
 
-    @Test
+    @Test 
     public void testAddition() {
         assertEquals(30, c.add(10, 20));
     }
